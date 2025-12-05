@@ -1,5 +1,5 @@
 # Migration barrier dataset
-Dataset of calculated migration barriers over a wide range of electrode and solid electrolyte materials that have been explored for battery applications. The dataset is part of the work, "A literature-derived dataset of migration barriers for quantifying ionic transport in battery materials" by Reshma Devi, Avaneesh Balasubramanian, Keith Butler, and Gopalakrishnan Sai Gautam, that is currently under review. A pre-print of the manuscript can be found on [arXiv](https://arxiv.org/abs/2508.06459).
+Dataset of calculated migration barriers over a wide range of electrode and solid electrolyte materials that have been explored for battery applications. The dataset is part of the work, "A literature-derived dataset of migration barriers for quantifying ionic transport in battery materials" by Reshma Devi, Avaneesh Balasubramanian, Keith Butler, and Gopalakrishnan Sai Gautam, that is published on Scientific Data at this [DoI](https://doi.org/10.1038/s41597-025-06196-x). A pre-print of the manuscript can be found on [arXiv](https://arxiv.org/abs/2508.06459). Data compiled in this repository is also available on [Zenodo](https://doi.org/10.5281/zenodo.17240095).
 
 The json file contains the complete data and each entry has 11 keywords. The description for each keyword is as follows
 
@@ -60,4 +60,4 @@ This repo hosts a curated collection of migration barriers for battery-relevant 
  * Open a new pull request  
 
 
-In case you use our dataset in your work, we will appreciate a citation to our pre-print that is currently available at [arXiv](https://arxiv.org/abs/2508.06459).
+In case you use our dataset in your work, we will appreciate a citation to our manuscript that is currently available at [DoI](https://doi.org/10.1038/s41597-025-06196-x).
